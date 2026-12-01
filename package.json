@@ -17,7 +17,7 @@
     "cross-env": "^10.1.0",
     "dotenv-defaults": "^6.0.0",
     "eslint": "^8.57.1",
-    "eslint-config-prettier": "^10.1.8",
+    "eslint-config-prettier": "^10.1.9",
     "eslint-plugin-prettier": "^5.5.7",
     "eslint-plugin-sort-keys-fix": "^1.1.2",
     "eslint-plugin-typescript-sort-keys": "^2.1.0",
