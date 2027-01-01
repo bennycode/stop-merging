@@ -27,7 +27,7 @@
     "prettier": "^3.10.1",
     "pretty-quick": "^4.2.2",
     "rimraf": "^6.1.4",
-    "ts-jest": "^29.4.15",
+    "ts-jest": "^29.4.16",
     "ts-node": "^10.9.2",
     "typescript": "^5.9.3"
   },
