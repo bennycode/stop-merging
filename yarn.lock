@@ -505,10 +505,10 @@
   resolved "https://registry.npmjs.org/@eslint/js/-/js-8.57.1.tgz#de633db3ec2ef6a3c89e2f19038063e8a122e2c2"
   integrity sha512-d9zaMRSTIKDLhctzH12MtXvJKSSUhaHcjV+2Z+GK+EEY7XKpP5yR4x+N3TAcHTcu963nIr+TMcCb4DBCYX1z6Q==
 
-"@evilmartians/lefthook@^2.2.4":
-  version "2.2.4"
-  resolved "https://registry.npmjs.org/@evilmartians/lefthook/-/lefthook-2.2.4.tgz#98baa221125643074060a57d907bd5b7b620ca02"
-  integrity sha512-N8mxT97rzuKySGga2fkIHbs9DYUzbLrPNzgUUX8mSu+s4/5OS0Ow7B3TxQjJ0WHXpm8wpJize0Ib2QuLA4/A4w==
+"@evilmartians/lefthook@^2.3.3":
+  version "2.3.3"
+  resolved "https://registry.npmjs.org/@evilmartians/lefthook/-/lefthook-2.3.3.tgz#901d508e3c56fcc22d81c526d949b779d586d7f4"
+  integrity sha512-FFqaUL/OKSjxcAWPhVcSChkLRqp3AfK/LE9xlcgSVC0Hs8RkCW23oFn60mnQkdrTFXH4pn3F+EGzwW0n7RH6Bw==
 
 "@fastify/busboy@^2.0.0":
   version "2.1.1"
